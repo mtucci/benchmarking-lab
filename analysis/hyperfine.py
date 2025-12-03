@@ -52,7 +52,7 @@ def compare(experiments):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Analyze hyperfine benchmark results.")
     parser.add_argument('file', type=str, help="Path to the hyperfine JSON results file.")
-    parser.add_argument('more_files', type=str, nargs='+', default=None,
+    parser.add_argument('more_files', type=str, nargs='*', default=None,
                         help="(Optional) Path to other hyperfine JSON results files for comparison.")
     args = parser.parse_args()
     
