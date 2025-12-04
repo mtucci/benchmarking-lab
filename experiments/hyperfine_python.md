@@ -50,7 +50,7 @@ hyperfine \
   --show-output \               # Show command output
   --warmup 3 \                  # Number of warmup runs
   --runs 10 \                   # Number of measured runs
-  --json-export results.json \  # Export results to JSON file
+  --export-json results.json \  # Export results to JSON file
    'python3 script.py'          # Command to benchmark
 ```
 
@@ -60,7 +60,7 @@ hyperfine \
   --show-output \
   --warmup 0 \
   --runs 100 \
-  --json-export bench1.json \
+  --export-json bench1.json \
    'python3 benchmarks/python/bench1.py'
 ```
 
